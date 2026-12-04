@@ -2,6 +2,7 @@ remote_theme: coursweb/jk-theme
 title: Découpe et gravure laser
 description: Un cours sur la découpe et gravure laser
 lang: fr-FR
+version: 1.0
 chapters:
  - title: Cours-web
    url: https://cours-web.ch/
